@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>سیاست حریم خصوصی — حساب من</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f7fb;
+    --surface: #ffffff;
+    --text: #132238;
+    --muted: #52627a;
+    --primary: #0f766e;
+    --primary-soft: #e6f4f1;
+    --border: #dbe4ef;
+    --shadow: 0 10px 30px rgba(15, 40, 70, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b1220;
+      --surface: #121c2d;
+      --text: #e8eef7;
+      --muted: #a7b6cb;
+      --primary: #5eead4;
+      --primary-soft: #12332f;
+      --border: #24344c;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Vazirmatn, "Segoe UI", Tahoma, "Iranian Sans", sans-serif;
+    line-height: 1.9;
+    font-size: 16px;
+  }
+  .wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 16px 56px;
+  }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 24px;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  h1 {
+    margin: 0 0 10px;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    line-height: 1.5;
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 1.15rem;
+    color: var(--primary);
+  }
+  p { margin: 0 0 12px; }
+  .meta { color: var(--muted); font-size: 0.92rem; }
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+  }
+  nav.toc strong { display: block; margin-bottom: 8px; }
+  nav.toc ul {
+    margin: 0;
+    padding: 0 18px 0 0;
+    columns: 2;
+    column-gap: 24px;
+  }
+  nav.toc li { margin-bottom: 4px; }
+  nav.toc a { color: var(--text); text-decoration: none; }
+  nav.toc a:hover { color: var(--primary); text-decoration: underline; }
+  section.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+  }
+  ul, ol { padding: 0 20px 0 0; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 12px;
+    font-size: 0.95rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: right;
+    vertical-align: top;
+  }
+  th { background: var(--primary-soft); color: var(--text); }
+  code {
+    font-family: Consolas, monospace;
+    direction: ltr;
+    unicode-bidi: embed;
+    background: var(--primary-soft);
+    padding: 1px 5px;
+    border-radius: 5px;
+    font-size: 0.9em;
+  }
+  .note {
+    border-right: 4px solid var(--primary);
+    background: var(--primary-soft);
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin: 10px 0;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 24px;
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 20px 12px 40px; }
+    header.hero, section.card { padding: 18px 16px; border-radius: 14px; }
+    nav.toc ul { columns: 1; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="badge">سیاست حریم خصوصی</div>
+    <h1>برنامهٔ «حساب من»</h1>
+    <p class="meta">شناسه بسته: <code>ir.hesabman.app</code> — نسخهٔ <code>1.0.0</code> — تاریخ به‌روزرسانی: ۲۹ آذر ۱۴۰۵ (۲۰ دسامبر ۲۰۲۶)</p>
+    <p>این سند توضیح می‌دهد برنامهٔ «حساب من» چه اطلاعاتی را روی دستگاه شما ذخیره می‌کند، چرا به برخی مجوزها نیاز دارد و چگونه از اطلاعات شما محافظت می‌کند. خلاصهٔ مهم این است: <strong>همهٔ اطلاعات مالی شما فقط روی دستگاه خودتان می‌ماند و هیچ چیزی به هیچ سرور یا شخص ثالثی ارسال نمی‌شود.</strong></p>
+  </header>
+
+  <nav class="toc" aria-label="فهرست مطالب">
+    <strong>فهرست مطالب</strong>
+    <ul>
+      <li><a href="#sec-1">۱. اطلاعاتی که ذخیره می‌شود</a></li>
+      <li><a href="#sec-2">۲. عدم اتصال به اینترنت و عدم ارسال داده</a></li>
+      <li><a href="#sec-3">۳. پردازش پیامک‌های بانکی</a></li>
+      <li><a href="#sec-4">۴. فایل‌های پشتیبان و خروجی‌ها</a></li>
+      <li><a href="#sec-5">۵. مجوزهای برنامه و دلیل هرکدام</a></li>
+      <li><a href="#sec-6">۶. تبلیغات، تحلیل‌گرها و اشتراک‌گذاری</a></li>
+      <li><a href="#sec-7">۷. نگهداری، حذف و نگه‌داری داده‌ها</a></li>
+      <li><a href="#sec-8">۸. امنیت اطلاعات</a></li>
+      <li><a href="#sec-9">۹. تغییرات این سیاست</a></li>
+      <li><a href="#sec-10">۱۰. سلب مسئولیت و ارتباط با ما</a></li>
+    </ul>
+  </nav>
+
+  <section class="card" id="sec-1">
+    <h2>۱. اطلاعاتی که ذخیره می‌شود</h2>
+    <p>برنامه برای کارکرد خود، اطلاعاتی را که خود شما وارد می‌کنید به‌صورت محلی روی حافظهٔ دستگاه ذخیره می‌کند؛ از جمله:</p>
+    <ul>
+      <li>اطلاعات حساب‌ها و کیف پول‌ها (نام حساب، نوع، موجودی و شمارهٔ حساب یا کارت در صورت ورود توسط شما)</li>
+      <li>تراکنش‌های درآمد، هزینه و انتقال (مبلغ به ریال، تاریخ و زمان، دسته‌بندی، توضیحات و حساب مرتبط)</li>
+      <li>بدهی‌ها، طلب‌ها، مخاطبین، پرداخت‌ها و اقساط</li>
+      <li>یادآورها و تنظیمات برنامه مانند حالت تم و تنظیمات پیامک بانکی</li>
+      <li>تراکنش‌های در انتظار تأیید که از پیامک‌های بانکی استخراج شده‌اند</li>
+    </ul>
+    <p>این اطلاعات در پایگاه‌دادهٔ محلی برنامه روی دستگاه (و نه در فضای ابری) نگهداری می‌شود. برنامه هیچ حساب کاربری آنلاین، فرم ثبت‌نام یا شناسهٔ تبلیغاتی ندارد.</p>
+  </section>
+
+  <section class="card" id="sec-2">
+    <h2>۲. عدم اتصال به اینترنت و عدم ارسال داده</h2>
+    <p>برنامهٔ «حساب من» در فهرست مجوزهای خود <strong>مجوز دسترسی به اینترنت (<code>INTERNET</code>) را ندارد</strong>. به همین دلیل از نظر فنی امکان ارسال اطلاعات شما به اینترنت، سرورها یا اشخاص ثالث وجود ندارد. تمام محاسبات، گزارش‌ها، تشخیص بانک از متن پیامک و پردازش‌ها کاملاً روی دستگاه شما انجام می‌شود.</p>
+  </section>
+
+  <section class="card" id="sec-3">
+    <h2>۳. پردازش پیامک‌های بانکی</h2>
+    <p>قابلیت خواندن پیامک‌های بانکی کاملاً <strong>اختیاری</strong> است و تنها زمانی فعال می‌شود که خود شما آن را فعال کنید. در صورت فعال‌سازی:</p>
+    <ul>
+      <li>پیامک‌های بانکی روی همان دستگاه خوانده و برای تشخیص نوع تراکنش (واریز، برداشت و غیره) تحلیل می‌شوند.</li>
+      <li>تراکنش‌های تشخیص‌داده‌شده فقط به‌عنوان پیشنهاد «در انتظار تأیید» ذخیره می‌شوند و تا زمانی که شما آن‌ها را تأیید نکنید به حساب‌ها و گزارش‌های شما اضافه نمی‌شوند.</li>
+      <li>محتوای پیامک‌ها هرگز به هیچ سرور یا شخص ثالثی ارسال، آپلود یا با دیگران به اشتراک گذاشته نمی‌شود.</li>
+      <li>می‌توانید این قابلیت را در هر زمان از تنظیمات برنامه خاموش کنید و مجوز پیامک را از تنظیمات سیستم پس بگیرید.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="sec-4">
+    <h2>۴. فایل‌های پشتیبان و خروجی‌ها</h2>
+    <p>برنامه می‌تواند فایل پشتیبان رمزنگاری‌شده و گزارش‌های خروجی (CSV سازگار با اکسل یا PDF) بسازد. این فایل‌ها فقط در محلی که خود شما انتخاب می‌کنید ذخیره می‌شوند و برنامه آن‌ها را به‌طور خودکار به جایی ارسال نمی‌کند. مسئولیت نگهداری ایمن فایل پشتیبان بر عهدهٔ خود شماست؛ در صورت گم‌شدن یا حذف آن، بازیابی اطلاعات امکان‌پذیر نیست.</p>
+    <div class="note">پیش از به‌روزرسانی برنامه، حذف برنامه، پاک‌کردن داده‌های برنامه یا تغییر گوشی، حتماً یک فایل پشتیبان تهیه کنید.</div>
+  </section>
+
+  <section class="card" id="sec-5">
+    <h2>۵. مجوزهای برنامه و دلیل هرکدام</h2>
+    <p>مجوزهایی که برنامه درخواست می‌کند تنها برای کارکردهای مشخص زیر هستند:</p>
+    <table>
+      <thead>
+        <tr><th>مجوز</th><th>دلیل استفاده</th><th>اختیاری؟</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>RECEIVE_SMS</code> و <code>READ_SMS</code></td><td>خواندن پیامک‌های بانکی روی همان دستگاه برای پیشنهاد سریع تراکنش‌ها</td><td>بله؛ فقط با فعال‌کردن قابلیت پیامک بانکی</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>نمایش یادآور اقساط و بدهی‌ها</td><td>بله؛ فقط با فعال‌کردن یادآورها</td></tr>
+        <tr><td><code>SCHEDULE_EXACT_ALARM</code> و <code>USE_EXACT_ALARM</code></td><td>زمان‌بندی دقیق یادآورها</td><td>بله؛ فقط با فعال‌کردن یادآورها</td></tr>
+        <tr><td><code>USE_BIOMETRIC</code></td><td>قفل برنامه با اثر انگشت یا تأیید هویت دستگاه</td><td>بله؛ فقط با فعال‌کردن قفل برنامه</td></tr>
+        <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>فعال‌سازی مجدد یادآورها پس از روشن‌شدن گوشی</td><td>مرتبط با یادآورها</td></tr>
+        <tr><td><code>WAKE_LOCK</code>، <code>ACCESS_NETWORK_STATE</code>، <code>FOREGROUND_SERVICE</code></td><td>مجوزهای داخلی کتابخانهٔ زمان‌بندی کارهای سیستم برای اجرای قابل‌اعتماد یادآورها</td><td>خودکار توسط کتابخانه</td></tr>
+      </tbody>
+    </table>
+    <p>برنامه هیچ مجوزی برای اینترنت، دوربین، مخاطبین تلفن، موقعیت مکانی یا شناسهٔ دستگاه درخواست نمی‌کند.</p>
+  </section>
+
+  <section class="card" id="sec-6">
+    <h2>۶. تبلیغات، تحلیل‌گرها و اشتراک‌گذاری</h2>
+    <p>در این برنامه هیچ تبلیغاتی نمایش داده نمی‌شود، هیچ ابزار تحلیلی یا ردیاب رفتاری وجود ندارد، هیچ خرید درون‌برنامه‌ای وجود ندارد و هیچ اطلاعاتی با اشخاص ثالث به اشتراک گذاشته یا فروخته نمی‌شود.</p>
+  </section>
+
+  <section class="card" id="sec-7">
+    <h2>۷. نگهداری، حذف و نگه‌داری داده‌ها</h2>
+    <ul>
+      <li>اطلاعات تا زمانی که خودتان برنامه یا داده‌های آن را حذف نکنید روی دستگاه باقی می‌ماند.</li>
+      <li>با پاک‌کردن داده‌های برنامه از تنظیمات سیستم یا حذف برنامه، همهٔ اطلاعات محلی حذف می‌شود. برنامهٔ «حساب من» کپی دیگری از داده‌های شما در جایی نگه نمی‌دارد.</li>
+      <li>حذف یک مخاطب یا بدهی در برنامه به‌صورت نرم (پنهان‌سازی از فهرست‌های فعال) انجام می‌شود تا سوابق مالی و تراکنش‌ها دست‌نخورده بمانند.</li>
+      <li>برای حذف کامل همهٔ داده‌ها می‌توانید از گزینهٔ پاک‌کردن داده‌های برنامه در تنظیمات گوشی استفاده کنید.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="sec-8">
+    <h2>۸. امنیت اطلاعات</h2>
+    <p>اطلاعات مالی روی دستگاه شما و در محدودهٔ حافظهٔ خصوصی برنامه ذخیره می‌شود. برنامه از قفل بیومتریک، پشتیبان‌گیری رمزنگاری‌شده و تنظیمات امنیتی سیستم برای محافظت از اطلاعات پشتیبانی می‌کند. با این حال، هیچ روش ذخیره‌سازی روی دستگاه به‌طور مطلق صددرصد امن نیست؛ بنابراین توصیه می‌شود از قفل صفحهٔ گوشی استفاده کنید، فایل‌های پشتیبان را در جای امن نگه دارید و رمز عبور پشتیبان را با کسی به اشتراک نگذارید.</p>
+  </section>
+
+  <section class="card" id="sec-9">
+    <h2>۹. تغییرات این سیاست</h2>
+    <p>اگر در نسخه‌های آینده تغییراتی در نحوهٔ ذخیره‌سازی یا مجوزهای برنامه ایجاد شود، این صفحه به‌روزرسانی خواهد شد و تاریخ به‌روزرسانی در بالای صفحه درج می‌گردد. از آنجا که برنامه هیچ داده‌ای را جمع‌آوری یا ارسال نمی‌کند، هیچ تغییری در مالکیت یا انتقال اطلاعات شما به اشخاص ثالث وجود نخواهد داشت.</p>
+  </section>
+
+  <section class="card" id="sec-10">
+    <h2>۱۰. سلب مسئولیت و ارتباط با ما</h2>
+    <p>«حساب من» یک نرم‌افزار مستقل شخصی است و هیچ وابستگی، نمایندگی یا تأییدیه‌ای از سوی بانک‌ها، مؤسسات مالی، پیام‌رسان‌ها یا کافه‌بازار ندارد. نام و نشان بانک‌ها تنها برای شناسایی بصری حساب‌ها استفاده شده و متعلق به مالکان قانونی آن‌هاست. محاسبات و گزارش‌های برنامه صرفاً جنبهٔ شخصی دارند و جایگزین مشاورهٔ مالی یا رسمی نیستند.</p>
+    <p>اگر پرسشی دربارهٔ این سیاست حریم خصوصی دارید، می‌توانید از بخش نظرات یا پشتیبانی صفحهٔ برنامه در کافه‌بازار با ما در ارتباط باشید.</p>
+  </section>
+
+  <footer>
+    <p>سیاست حریم خصوصی برنامهٔ «حساب من» — نسخهٔ ۱.۰.۰</p>
+  </footer>
+</div>
+</body>
+</html>
